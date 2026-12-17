@@ -3,12 +3,12 @@ import { BIRTHDAY_CONFIG } from '../config/birthday';
 import { PixelIcon } from './PixelIcons';
 import { retroAudio } from '../audio/retroAudio';
 
-export function Level5Achievements({ unlockedIds, onNext }) {
+export function Level4Achievements({ unlockedIds, onNext }) {
   const total = BIRTHDAY_CONFIG.achievements.length;
   const unlockedCount = unlockedIds.length;
 
   return (
-    <section aria-label="Level 05 Achievement Room">
+    <section aria-label="Level 04 Achievement Room">
       <div
         style={{
           display: 'flex',
@@ -21,7 +21,7 @@ export function Level5Achievements({ unlockedIds, onNext }) {
       >
         <div>
           <div className="pixel-heading" style={{ fontSize: 11, color: '#FFDC70' }}>
-            LEVEL 05 // ACHIEVEMENT ROOM
+            LEVEL 04 // ACHIEVEMENT ROOM
           </div>
           <h2 className="pixel-heading" style={{ fontSize: 22, color: '#8CFA94', margin: '6px 0 0' }}>
             TROPHY GALLERY ({unlockedCount}/{total})
@@ -36,7 +36,7 @@ export function Level5Achievements({ unlockedIds, onNext }) {
             onNext();
           }}
         >
-          FINAL LEVEL: PLAYER 2 &gt;&gt;
+          LEVEL 05: PLAYER 2 &gt;&gt;
         </button>
       </div>
 

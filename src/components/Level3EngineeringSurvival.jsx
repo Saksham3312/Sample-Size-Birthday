@@ -111,7 +111,7 @@ export default function Level3EngineeringSurvival({
               onNext();
             }}
           >
-            {status === 'victory' ? 'NEXT: ARCHIVES >>' : 'SKIP LEVEL >>'}
+            {status === 'victory' ? 'NEXT: ACHIEVEMENT ROOM >>' : 'SKIP LEVEL >>'}
           </button>
         </div>
       </div>
@@ -217,7 +217,7 @@ export default function Level3EngineeringSurvival({
                   onNext();
                 }}
               >
-                CONTINUE TO ARCHIVES &gt;&gt;
+                CONTINUE TO ACHIEVEMENT ROOM &gt;&gt;
               </button>
             </div>
           </div>

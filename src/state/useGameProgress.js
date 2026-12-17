@@ -13,7 +13,7 @@ const DEFAULT_STATE = {
   heightDlcAttempted: false,
   ragebaitCompleted: false,
   survivalCompleted: false,
-  archivesVisited: false,
+  saveVersion: 2,
   newGamePlus: 0,
   muted: false,
   volume: 0.45,
@@ -24,12 +24,21 @@ function loadInitialState() {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_STATE;
     const parsed = JSON.parse(raw);
-    return {
-      ...DEFAULT_STATE,
-      ...parsed,
-      // Always start at boot or title? Let's start at boot on fresh visit, or keep saved progress while starting at boot
-      screen: 'boot',
-    };
+    const saved = { ...DEFAULT_STATE };
+    for (const key of Object.keys(DEFAULT_STATE)) {
+      if (Object.hasOwn(parsed, key)) saved[key] = parsed[key];
+    }
+
+    // In the original save format, level4 belonged to the removed stage.
+    const completed = Array.isArray(parsed.completedLevels) ? parsed.completedLevels : [];
+    const unlocked = Array.isArray(parsed.unlockedAchievements) ? parsed.unlockedAchievements : [];
+    saved.completedLevels = ['level1', 'level2', 'level3', 'level4', 'final'].filter((id) =>
+      completed.includes(id === 'level4' && parsed.saveVersion !== 2 ? 'level5' : id)
+    );
+    saved.unlockedAchievements = BIRTHDAY_CONFIG.achievements
+      .map(({ id }) => id)
+      .filter((id) => unlocked.includes(id));
+    return { ...saved, saveVersion: 2, screen: 'boot' };
   } catch {
     return DEFAULT_STATE;
   }

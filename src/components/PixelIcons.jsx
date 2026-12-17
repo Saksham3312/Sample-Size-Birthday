@@ -67,16 +67,6 @@ export function PixelIcon({ name, size = 24, color = 'currentColor' }) {
           <rect x="7" y="9" width="2" height="3" fill="#101015" />
         </svg>
       );
-    case 'cartridge':
-      return (
-        <svg {...props}>
-          <rect x="3" y="2" width="10" height="12" fill="#9B7EDE" />
-          <rect x="4" y="3" width="8" height="2" fill="#101015" />
-          <rect x="5" y="6" width="6" height="5" fill="#F5F5E7" />
-          <rect x="6" y="7" width="4" height="2" fill="#8CFA94" />
-          <rect x="5" y="12" width="6" height="2" fill="#FFDC70" />
-        </svg>
-      );
     case 'trophy':
       return (
         <svg {...props}>

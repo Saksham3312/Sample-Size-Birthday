@@ -1,5 +1,5 @@
 // Central configuration file for SAMPLE SIZE — The Birthday Update.
-// Edit this file to customize names, stats, dialogue, projects, photos, achievements, and credits.
+// Edit this file to customize names, stats, dialogue, achievements, and credits.
 
 export const BIRTHDAY_CONFIG = {
   friendName: 'Om',
@@ -104,72 +104,6 @@ export const BIRTHDAY_CONFIG = {
     bossName: 'PROJECT SUBMISSION',
   },
 
-  // Replace photo paths with files placed inside public/memories/ (e.g. '/memories/mission-01.jpg').
-  // Leave photo as null or missing to render an original pixel-art cartridge illustration.
-  archives: [
-    {
-      id: 'mission-01',
-      code: 'SAVE SLOT 01',
-      name: '[PROJECT 01 — EDITABLE PLACEHOLDER]',
-      photo: null,
-      placeholderTheme: 'hardware',
-      status: 'COMPLETED',
-      description:
-        'Add your real project summary here in src/config/birthday.js. Describe what you and Om built together.',
-      funnyIncidents:
-        'Placeholder: Add that one moment where something caught fire, crashed before demo, or caused instant ragebait.',
-      developmentStruggles:
-        'Placeholder: Late-night debugging, missing jumper wires, or questionable architecture decisions.',
-      sharedAccomplishments:
-        'Placeholder: Somehow pulled it off before the deadline and celebrated.',
-    },
-    {
-      id: 'mission-02',
-      code: 'SAVE SLOT 02',
-      name: '[PROJECT 02 — EDITABLE PLACEHOLDER]',
-      photo: null,
-      placeholderTheme: 'code',
-      status: 'COMPLETED',
-      description:
-        'Add another shared engineering project, hackathon, or college lab adventure here.',
-      funnyIncidents:
-        'Placeholder: Insert iconic quote, inside joke, or viva moment.',
-      developmentStruggles:
-        'Placeholder: Merge conflicts, compiler errors, and zero sleep.',
-      sharedAccomplishments:
-        'Placeholder: Demoed it live and survived the questions.',
-    },
-    {
-      id: 'mission-03',
-      code: 'SAVE SLOT 03',
-      name: '[COLLEGE MEMORY — EDITABLE PLACEHOLDER]',
-      photo: null,
-      placeholderTheme: 'campus',
-      status: 'UNLOCKED',
-      description:
-        'A dedicated slot for your favorite college memory, trip, or chaotic canteen/lab session.',
-      funnyIncidents:
-        'Placeholder: Insert the story you both still bring up.',
-      developmentStruggles:
-        'Placeholder: Trying to keep a straight face while ragebaiting.',
-      sharedAccomplishments:
-        'Placeholder: Unbreakable co-op energy.',
-    },
-    {
-      id: 'future-projects',
-      code: 'SAVE SLOT 04',
-      name: 'FUTURE PROJECTS',
-      photo: null,
-      placeholderTheme: 'locked',
-      locked: true,
-      status: 'LOCKED — IN PROGRESS',
-      description: 'The campaign is far from over.',
-      funnyIncidents: 'Classified until next semester.',
-      developmentStruggles: 'Pending future questionable ideas.',
-      sharedAccomplishments: 'To be unlocked together.',
-    },
-  ],
-
   achievements: [
     {
       id: 'min_height_max_anger',
@@ -205,13 +139,6 @@ export const BIRTHDAY_CONFIG = {
       description: 'Maximum height reached. Further upgrades are not supported.',
       icon: 'lock',
       secret: true,
-    },
-    {
-      id: 'coop_partner',
-      title: 'Co-op Partner',
-      description: 'Visit the project archives.',
-      icon: 'cartridge',
-      secret: false,
     },
     {
       id: 'level_up',

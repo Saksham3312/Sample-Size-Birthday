@@ -6,8 +6,7 @@ import { BootSequence } from './components/BootSequence';
 import { TitleScreen } from './components/TitleScreen';
 import { Level1CharacterSelect } from './components/Level1CharacterSelect';
 import { Level2Ragebait } from './components/Level2Ragebait';
-import { Level4Archives } from './components/Level4Archives';
-import { Level5Achievements } from './components/Level5Achievements';
+import { Level4Achievements } from './components/Level4Achievements';
 import { FinalLevelPlayer2 } from './components/FinalLevelPlayer2';
 import { EndCredits } from './components/EndCredits';
 import { AchievementToasts } from './components/AchievementToasts';
@@ -22,9 +21,8 @@ const NAV_LEVELS = [
   { id: 'level1', label: '01: PROFILE' },
   { id: 'level2', label: '02: RAGEBAIT' },
   { id: 'level3', label: '03: SURVIVAL' },
-  { id: 'level4', label: '04: ARCHIVES' },
-  { id: 'level5', label: '05: TROPHIES' },
-  { id: 'final', label: '06: PLAYER 2' },
+  { id: 'level4', label: '04: TROPHIES' },
+  { id: 'final', label: '05: PLAYER 2' },
   { id: 'credits', label: 'CREDITS' },
 ];
 
@@ -247,17 +245,12 @@ export default function App() {
           )}
 
           {state.screen === 'level4' && (
-            <Level4Archives
-              onNext={() => navigateTo('level5')}
-              unlockAchievement={unlockAchievement}
-              onMarkCompleted={markLevelCompleted}
-            />
-          )}
-
-          {state.screen === 'level5' && (
-            <Level5Achievements
+            <Level4Achievements
               unlockedIds={state.unlockedAchievements}
-              onNext={() => navigateTo('final')}
+              onNext={() => {
+                markLevelCompleted('level4');
+                navigateTo('final');
+              }}
             />
           )}
 

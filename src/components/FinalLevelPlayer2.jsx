@@ -158,7 +158,7 @@ export function FinalLevelPlayer2({
   };
 
   return (
-    <section aria-label="Final Level Player 2">
+    <section aria-label="Level 05 Player 2">
       <div
         className="pixel-panel pixel-panel--purple"
         style={{
@@ -185,7 +185,7 @@ export function FinalLevelPlayer2({
         {/* Top Dialogue */}
         <div style={{ position: 'relative', zIndex: 2, padding: '24px 20px 10px' }}>
           <div className="pixel-heading" style={{ fontSize: 10, color: '#9B7EDE', marginBottom: 12 }}>
-            FINAL LEVEL // ROOFTOP — PLAYER 2
+            LEVEL 05 // ROOFTOP — PLAYER 2
           </div>
 
           <div
